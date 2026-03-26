@@ -1,0 +1,184 @@
+<?php include_once("../include/inc_Head.php"); ?>
+<link rel="stylesheet" href="./css/jquery.fullPage.css" />
+<script type="text/javascript" src="./js/jquery.min.js"></script>
+<script type="text/javascript" src="./js/jquery.fullPage.js"></script>
+<script type="text/javascript">
+    $(document).ready(function() {
+			$('#fullpage').fullpage({
+				anchors: ['firstPage', 'secondPage', '3rdPage', '4thpage', '5thpage', 'lastPage'],
+				menu: '#menu',
+				navigation: true,
+				scrollingSpeed: 1000,
+                responsiveWidth: 1024,
+			});
+			
+		});
+
+        document.addEventListener('DOMContentLoaded', function() {
+    const menuButton = document.querySelector('.menu'); // .menu의 자식 a 요소 선택
+    const sidePanel = document.getElementById('side-panel');
+    const closeButton = document.getElementById('close-btn');
+
+    // Menu button 클릭 시 side-panel 보이기
+    menuButton.addEventListener('click', function(event) {
+        event.preventDefault(); // 기본 링크 클릭 동작 방지
+        sidePanel.style.left = "0";
+    });
+
+    // Close button 클릭 시 side-panel 숨기기
+    closeButton.addEventListener('click', function() {
+        sidePanel.style.left = "-100%";
+    });
+});   
+</script>
+<style type="text/css">
+    #fp-nav ul li:last-child{display:none;}
+</style>
+</head>
+
+<body>
+    <?php include_once("./inc_Top.php"); ?>
+    <div id="fullpage">
+        <div class="section" id="section1">
+            <div class="wrap">
+                <div class="text">
+                    <h1>프리미엄 주방의 새로운 기준, OKEE</h1>
+                    <p>탁월한 디자인과 정밀한 기술로 완성된 주방 제품<br>
+                    당신의 주방에 품격과 실용성을 더합니다.</p>
+                </div>
+            </div>
+        </div>
+        <div class="section" id="section2">
+            <div class="wrap">
+                <div class="text">
+                    <h1>Kitchen Sinks</h1>
+                    <p>자연의 선명한 빛과 고요한 물결, 잔잔한 반사를 담아내어,<br>
+                    주방 공간에 평온함과 안락함을 선사합니다.</p>
+                </div>
+                <ul>
+                    <li><a href="satin.html">Belago</a></li>
+                    <li><a href="noir.html">Noir</a></li>
+                    <li><a href="embossed.html">Embo</a></li>
+                    <li><a href="inset.html">Inset</a></li>
+                    <!-- <li><a href="">Lay-on</a></li> -->
+                </ul>
+                <a href="belago.html" class="more">VIEW MORE</a>
+            </div>
+        </div>
+        <div class="section" id="section3">
+            <div class="wrap">
+                <div class="text">
+                    <h1>Kitchen Drains</h1>
+                    <p>30여 년의 기술려과 혁신이 담긴 주방용배수구<br>
+                    최신 트렌드를 반영한 최상의 주방 솔루션</p>
+                </div>
+                <ul>
+                    <li><a href="stainless.html">Stainless Still Drains</a></li>
+                    <li><a href="drains.html">Standard Drains</a></li>
+                </ul>
+                <a href="stainless.html" class="more">VIEW MORE</a>
+            </div>
+        </div>
+        <div class="section" id="section4">
+            <div class="wrap">
+                <div class="text">
+                    <h1>Built-in Outlets</h1>
+                    <p>기존의 단순 주방 환경을 벗어나 언제나 편리하게<br>
+                    무선충전과 거치대 기능을 동시에!</p>
+                </div>
+                <a href="outlets.html" class="more">VIEW MORE</a>
+            </div>
+        </div>
+        <div class="section" id="section5">
+            <div class="wrap">
+                <img src="/images/okee.png">
+                <div class="boxes">
+                    <div class="box">
+                        <h2>About us</h2>
+                        <p>OKEE의 모기업, 주식회사 제이케이지는<br>
+                        정부 인증 뿌리기술 전문기업 입니다.</p>
+                        <a href="aboutus.html" class="more">VIEW MORE</a>
+                    </div>
+                    <div class="box">
+                        <h2>Brand</h2>
+                        <p>고객의 일상에 가치를 더하는 주방용품을 제공하며,<br>
+                        제품의 아름다움, 기능성, 내구성을 중요하게 생각합니다.</p>
+                        <a href="history.html" class="more">VIEW MORE</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section fp-auto-height" id="section6">
+            <footer>
+                <div class="container">
+                    <img src="/images/footer_logo.png">
+                    <div class="area">
+                        <div class="left">
+                            <p><b>회사명</b> 주식회사 제이케이지&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;<b>대표자</b> 이재규&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;<b>사업자등록번호</b> 215-87-53717 <a href="">[사업자번호조회]</a></p>
+                            <p><b>ADDRESS</b> 충청북도 음성군 감곡면 대학길 242-40</p>
+                            <p><b>대표전화</b> 043-877-9626&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;<b>이메일</b> jkglobalindustry@gmail.com&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;<b>정보보호책임자</b> 이재기</p>
+                            <p class="copyright">COPYRIGHT ⓒ 2024 JK GLOBAL INDUSTRY. ALL RIGHTS RESERVED.</p>
+                            <div class="links">
+                                <a href="https://www.instagram.com/okee.official" target="_blank"><img src="/images/instagram.png"></a>
+                                <a href=""><img src="/images/facebook.png"></a>
+                                <a href=""><img src="/images/youtube.png"></a>
+                            </div>
+                        </div>
+                        <div class="right">
+                            <ul>
+                                <li><a href="aboutus.html">About</a>
+                                    <ul>
+                                        <li><a href="aboutus.html">About us</a></li>
+                                        <li><a href="history.html">History</a></li>
+                                        <li><a href="countries.html">Export Countries</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="belago.html">product</a>
+                                    <ul>
+                                        <li><a href="belago.html">Kitchen Sinks</a>
+                                            <ul>
+                                                <li><a href="satin.html">Belago Satin Silver</a></li>
+                                                <li><a href="noir.html">Noir</a></li>
+                                                <li><a href="embo.html">Embossed pattern</a></li>
+                                                <!-- <li><a href="inset.html">Inset</a></li> -->
+                                                <!-- <li><a href="">Lay-on</a></li> -->
+                                            </ul>
+                                        </li>
+                                        <li><a href="inset.html">Inset Sinks</a></li>
+                                        <li><a href="stainless.html">Kitchen Drains</a>
+                                            <ul>
+                                                <li><a href="stainless.html">Stainless Still Drains</a></li>
+                                                <li><a href="drains.html">Standard Drains</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="outlets.html">Built-in Outlets</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="credential.html">Resources</a>
+                                    <ul>
+                                        <li><a href="credential.html">Credential</a></li>
+                                        <li><a href="catalog.html">Catalog</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="inspiration.html">Inspiration</a>
+                                    <ul>
+                                        <li><a href="inspiration.html">Gallery</a></li>
+                                        <li><a href="inspiration.html">Video</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="notice.html">Contact</a>
+                                    <ul>
+                                        <li><a href="notice.html">Notice</a></li>
+                                        <li><a href="faq.html">FAQ</a></li>
+                                        <li><a href="contact.html">Contact us</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="https://smartstore.naver.com/leeandwon" target="_blank">Online shop</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
